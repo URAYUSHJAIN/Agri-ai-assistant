@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Disease Detector - AI Assistant for Farmers</title>
+    <meta name="description" content="AI-powered plant disease detection tool for farmers. Upload plant images and get instant diagnosis and treatment recommendations.">
+    <meta name="keywords" content="plant disease, agriculture, AI, farming, plant health, crop protection">
+    <meta name="author" content="Plant Disease Detector">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Plant Disease Detector - AI Assistant for Farmers">
+    <meta property="og:description" content="AI-powered plant disease detection tool for farmers. Upload plant images and get instant diagnosis and treatment recommendations.">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Plant Disease Detector - AI Assistant for Farmers">
+    <meta property="twitter:description" content="AI-powered plant disease detection tool for farmers. Upload plant images and get instant diagnosis and treatment recommendations.">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌱 Plant Disease Detector</h1>
+            <p>AI-powered plant health analysis for farmers</p>
+        </header>
+
+        <main>
+            <div class="upload-section">
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-content">
+                        <div class="upload-icon">📷</div>
+                        <h3>Upload Plant Image</h3>
+                        <p>Drag and drop an image or click to select</p>
+                        <input type="file" id="fileInput" accept="image/*" hidden>
+                        <button class="upload-btn" onclick="document.getElementById('fileInput').click()">
+                            Choose Image
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="image-preview" id="imagePreview">
+                    <img id="previewImg" src="" alt="Plant preview">
+                    <div class="preview-actions">
+                        <button class="analyze-btn" id="analyzeBtn">Analyze Plant 🔍</button>
+                        <button class="remove-btn" id="removeBtn">Remove Image</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="results-section" id="resultsSection">
+                <div class="chat-container">
+                    <div class="chat-header">
+                        <h3>🤖 AI Analysis Results</h3>
+                    </div>
+                    <div class="chat-content" id="chatContent">
+                        <!-- Analysis results will appear here -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="loading" id="loading">
+                <div class="spinner"></div>
+                <p>Analyzing your plant image...</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by Google Gemini AI • Helping farmers grow better crops</p>
+        </footer>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
